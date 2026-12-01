@@ -22,9 +22,9 @@ const Approute = () => {
         <Route element={<ProtectedRoute><AdminLayout /></ProtectedRoute>}>
           <Route path="/home" element={<Home />} />
           <Route path="/adminpage" element={<AdminDashboard />} />
-          <Route path="/sponsor" element={<SponsorPortal />} />
+          <Route path="/organizations-Portal" element={<SponsorPortal />} />
           <Route path="/caseworker" element={<CaseWorkerPortal />} />
-          <Route path="/client" element={<ClientPortal />} />
+          <Route path="/individual-Portal" element={<ClientPortal />} />
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/solutions" element={<SolutionsPage />} />
           <Route path="/demo" element={<BookDemoPage />} />
